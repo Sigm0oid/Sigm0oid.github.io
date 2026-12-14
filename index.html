@@ -1,291 +1,178 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
-  <title>Hamza's Personal Page</title>
-
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
-  <meta name="description" content="">
-  <meta name="keywords" content="">
-  <meta name="author" content="Tooplate">
-  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-
-  <link rel="stylesheet" href="css/bootstrap.min.css">
-  <link rel="stylesheet" href="css/all.min.css">
-  <link rel="stylesheet" href="css/owl.carousel.min.css">
-  <link rel="stylesheet" href="css/owl.theme.default.min.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
-    integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg=="
-    crossorigin="anonymous" referrerpolicy="no-referrer" />
-
-  <!-- MAIN CSS -->
-  <link rel="stylesheet" href="css/tooplate-ben-resume-style.css">
-  <!--
-Tooplate 2120 Ben Resume
-https://www.tooplate.com/view/2120-ben-resume
--->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hamza Rhibi</title>
+<meta name="description" content="Hamza Rhibi — Site Reliability Engineer at Google Search in Dublin. Handball goalkeeper, tinkerer, mentor.">
+<style>
+:root{--paper:#faf7f2;--ink:#1b1a17;--mute:#6f6a60;--rule:#e4ddd0;--accent:#b4472b;--accent2:#2d5d4b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 Georgia,"Iowan Old Style","Times New Roman",serif}
+a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(180,71,43,.35)}a:hover{border-bottom-color:var(--accent)}
+.sans{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+.wrap{max-width:860px;margin:auto;padding:0 22px}
+header{padding:26px 0 18px;border-bottom:1px solid var(--rule);display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px}
+header .name{font-size:20px;letter-spacing:.02em}
+header nav a{border:0;color:var(--mute);font-size:13px;margin-left:16px;text-transform:uppercase;letter-spacing:.12em}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;padding:60px 0 40px}
+.hero h1{font-size:46px;line-height:1.08;margin:0 0 16px;font-weight:400}
+.hero h1 em{font-style:italic;color:var(--accent)}
+.hero p{font-size:19px;color:#3a3630;margin:0 0 14px}
+.hero img{width:100%;border-radius:4px;box-shadow:12px 12px 0 var(--rule)}
+.kick{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);margin:0 0 10px}
+section{padding:44px 0;border-top:1px solid var(--rule)}
+h2{font-weight:400;font-size:30px;margin:0 0 20px}
+.lede{font-size:18px;color:#3a3630}
+.timeline{list-style:none;padding:0;margin:0}
+.timeline li{display:grid;grid-template-columns:130px 1fr;gap:18px;padding:14px 0;border-bottom:1px dotted var(--rule)}
+.timeline .when{color:var(--mute);font-size:14px;padding-top:4px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.legend{list-style:none;padding:0;margin:0;font-size:15px}
+.legend li{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px dotted var(--rule)}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:10px;vertical-align:middle}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pcard{background:#fff;border:1px solid var(--rule);border-radius:6px;padding:18px 20px}
+.pcard h3{margin:0 0 6px;font-size:19px;font-weight:600}
+.pcard p{margin:0;font-size:15px;color:#3a3630}
+.lbl{display:inline-block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;padding:2px 8px;border-radius:2px;margin-bottom:10px;color:#fff}
+.REL{background:#b4472b}.SPO{background:#2d5d4b}.FTH{background:#5a4a8a}.AI{background:#2a5a86}.FAM{background:#a3466e}.ENT{background:#b07a1f}
+.photos{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:200px 200px;gap:10px}
+.photos img{width:100%;height:100%;object-fit:cover;border-radius:4px}
+.photos img:first-child{grid-row:1/3}
+.roast{columns:2;column-gap:40px;font-size:16px}
+.roast p{break-inside:avoid;margin:0 0 12px;padding-left:16px;border-left:2px solid var(--rule)}
+blockquote{margin:0 0 18px;font-style:italic;font-size:17px}
+blockquote footer{font-style:normal;color:var(--mute);font-size:14px;margin-top:4px}
+.note{background:#fff;border:1px solid var(--rule);border-left:4px solid var(--accent2);padding:14px 18px;font-size:15px;border-radius:4px}
+.foot{padding:40px 0 60px;color:var(--mute);font-size:14px;border-top:1px solid var(--rule)}
+@media(max-width:760px){.hero,.split,.cards{grid-template-columns:1fr}.roast{columns:1}.photos{grid-template-columns:1fr 1fr;grid-template-rows:auto}.photos img{height:160px}.photos img:first-child{grid-row:auto;grid-column:1/3}}
+</style>
 </head>
+<body><div class="wrap">
 
-<body data-spy="scroll" data-target="#navbarNav" data-offset="50">
+<header>
+<div class="name">Hamza Rhibi</div>
+<nav class="sans"><a href="#work">Work</a><a href="#stats">Stats</a><a href="#projects">Projects</a><a href="#wip">In progress</a><a href="#roast">Roast</a><a href="#mentoring">Mentoring</a><a href="https://drive.google.com/file/d/1BKMNLicmdxrguiFLYefEPibZqSAn30CL/view?usp=sharing">CV</a></nav>
+</header>
 
-  <!-- MENU BAR -->
-  <nav class="navbar navbar-expand-lg">
-    <div class="container">
+<div class="hero">
+<div>
+<p class="kick sans">Dublin · Tunisian · SRE at Google Search</p>
+<h1>I keep the internet thingy <em>working good</em>. Then I go stand in a goal.</h1>
+<p>Site Reliability Engineer on Google Search for about four and a half years. Goalkeeper at Dublin City Handball. Dad. Lately, a person who solders badly but enthusiastically.</p>
+<p class="sans" style="font-size:15px"><a href="mailto:elrhibihamza@gmail.com">elrhibihamza@gmail.com</a> &nbsp;·&nbsp; <a href="https://github.com/Sigm0oid">GitHub</a> &nbsp;·&nbsp; <a href="https://twitter.com/sigm0oid">Twitter</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/rhibi-hamza/">LinkedIn</a></p>
+</div>
+<img src="images/office.jpg" alt="Hamza">
+</div>
 
-      <a class="navbar-brand" href="#">
-        Who/Hamza Rhibi
-      </a>
+<section id="work">
+<p class="kick sans">Work</p>
+<h2>What I do for a living</h2>
+<ul class="timeline">
+<li><span class="when sans">2021 → now</span><div><b>SRE, Google Search.</b> Serving infrastructure for Search and Lens: SLOs and alerting, traffic routing and isolation, capacity, incident response, and the RFCs that come after incidents. On-call long enough to have opinions about pagers.</div></li>
+<li><span class="when sans">before</span><div><b>Backend and infra engineering</b>, mostly Python and distributed systems. That's when <a href="https://github.com/Sigm0oid/dynamodb-geo.py">dynamodb-geo.py</a> was born; it is still my most-starred repo.</div></li>
+<li><span class="when sans">on the side</span><div>Mock interviews and mentoring for people going for SRE and SWE roles, open-source maintenance, and a slowly growing pile of ESP32 boards.</div></li>
+</ul>
+</section>
 
-      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
-        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
+<section id="habits">
+<p class="kick sans">Habits</p>
+<h2>Keeping up with AI, at both ends of the stack</h2>
+<p class="lede">Most of my evenings go to two things that look unrelated but aren't.</p>
+<p><b>At the top:</b> AI agents that do real work. RAG over things I care about, a personal agent that watches my bugs and CLs, pipelines that write, voice and publish content while I sleep.</p>
+<p><b>At the bottom:</b> domotics and low-level. ESP32 sensors, a quadcopter build (ESC, motors, flight controller and battery on the bench, frame still "in the cart"), and a twenty-year-old wired alarm panel in a second-hand house that I refuse to throw away. The long game is a home that runs on Home Assistant, not on subscriptions.</p>
+<p>The bet is simple: the people who will get the most out of AI are the ones who still understand what happens on the wire.</p>
+</section>
 
-      <div class="collapse navbar-collapse" id="navbarNav">
-        <ul class="navbar-nav mx-auto">
-          <li class="nav-item">
-            <a href="#intro" class="nav-link smoothScroll">Introduction</a>
-          </li>
+<section id="stats">
+<p class="kick sans">Stats</p>
+<h2>Where the week goes, PES 6 style</h2>
+<div class="split">
+<div id="hex"></div>
+<div>
+<p class="lede" style="margin-top:0">Six axes, one hexagon. Every project further down carries one of these labels.</p>
+<ul class="legend sans">
+<li><span><i style="background:#b4472b"></i>Reliability</span><b>30%</b></li>
+<li><span><i style="background:#2d5d4b"></i>Sport / handball</span><b>20%</b></li>
+<li><span><i style="background:#5a4a8a"></i>Faith</span><b>20%</b></li>
+<li><span><i style="background:#2a5a86"></i>AI / low-level</span><b>15%</b></li>
+<li><span><i style="background:#a3466e"></i>Family</span><b>10%</b></li>
+<li><span><i style="background:#b07a1f"></i>Entrepreneurship</span><b>5%</b></li>
+</ul>
+</div>
+</div>
+</section>
 
-          <li class="nav-item">
-            <a href="#about" class="nav-link smoothScroll">About Me</a>
-          </li>
+<section id="projects">
+<p class="kick sans">Projects</p>
+<h2>Things I've shipped or kept doing</h2>
+<div class="cards">
+<div class="pcard"><span class="lbl sans REL">Reliability</span><h3>Google Search SRE</h3><p>4.5 years and counting. The day job, and the biggest side of the hexagon for a reason.</p></div>
+<div class="pcard"><span class="lbl sans REL">Reliability</span><h3><a href="https://github.com/Sigm0oid/dynamodb-geo.py">dynamodb-geo.py</a></h3><p>Python port of awslabs/dynamodb-geo for geospatial queries on DynamoDB. ★31, 20 forks. Still maintained, still getting issues.</p></div>
+<div class="pcard"><span class="lbl sans AI">AI</span><h3><a href="https://github.com/Sigm0oid/chouflihal-rag">chouflihal-rag</a></h3><p>AI tooling and RAG over <i>Choufli Hal</i>, the Tunisian sitcom. Ask it anything; it answers like Sbouii would.</p></div>
+<div class="pcard"><span class="lbl sans FTH">Faith</span><h3><a href="https://github.com/Sigm0oid/last-minute-imam">last-minute-imam</a></h3><p>Finds recent khutbahs on YouTube, drafts read-aloud scripts with Gemini and cross-checks every Quran reference. For the imam who got the call on Thursday night.</p></div>
+<div class="pcard"><span class="lbl sans SPO">Sport</span><h3>Goalkeeper, Dublin City Handball</h3><p>About three years between the posts. A seven-metre throw is just an incident with a three-second time to resolve.</p></div>
+<div class="pcard"><span class="lbl sans SPO">Sport</span><h3>Gym</h3><p>About three years, consistently. No programme worth a blog post. Just showing up.</p></div>
+<div class="pcard"><span class="lbl sans FAM">Family</span><h3>Being a dad</h3><p>The one production system with no staging environment and no rollback.</p></div>
+<div class="pcard"><span class="lbl sans ENT">Entrepreneurship</span><h3>Mock interviews &amp; mentoring</h3><p>Through <a href="https://igotanoffer.com/en/coach/hamza-2">IGotAnOffer</a> and <a href="https://mentorcruise.com/mentor/hamzarhibi/">MentorCruise</a>. What people say is further down.</p></div>
+</div>
+</section>
 
-          <li class="nav-item">
-            <a href="#testimonials" class="nav-link smoothScroll">Reviews</a>
-          </li>
-          <li class="nav-item">
-            <a href="#" class="nav-link smoothScroll">Blog Posts</a>
-          </li>
+<section id="wip">
+<p class="kick sans">In progress</p>
+<h2>Ideas on the bench</h2>
+<div class="cards">
+<div class="pcard"><span class="lbl sans AI">AI · low-level</span><h3>5" quadcopter build</h3><p>Parts on the bench, frame missing, Betaflight tutorials watched twice. Fixed wing later. Goal: teach it to friends at a makerspace.</p></div>
+<div class="pcard"><span class="lbl sans AI">AI · domotics</span><h3>A home that runs locally</h3><p>ESP32 sensors and Home Assistant, starting with that old wired alarm panel.</p></div>
+<div class="pcard"><span class="lbl sans REL">Reliability</span><h3>dynamodb-geo in Rust</h3><p>A port that stays table-compatible with the Python and Java versions. Design drafted, crate not compiled yet.</p></div>
+<div class="pcard"><span class="lbl sans ENT">Entrepreneurship</span><h3>Short videos in Tunisian Derja</h3><p>AI-made shorts teaching home electrical basics: what not to do, what to buy. A pipeline from script to voice to published video.</p></div>
+<div class="pcard"><span class="lbl sans AI">AI</span><h3>Personal agent</h3><p>Watches my bugs, reviews my CLs and triages my inbox before I'm awake. Partly running already.</p></div>
+<div class="pcard"><span class="lbl sans FTH">Faith</span><h3>last-minute-imam v2</h3><p>Hadith cross-checking, newsletters, and a cleaner reading mode.</p></div>
+</div>
+</section>
 
-          <li class="nav-item">
-            <a href="#contact" class="nav-link smoothScroll">Contact</a>
-          </li>
-        </ul>
+<section id="photos">
+<p class="kick sans">Photos</p>
+<div class="photos"><img src="images/handball-save.jpg" alt="Save"><img src="images/handball-shout.jpg" alt="Organising the wall"><img src="images/handball-jump.jpg" alt="Off the line"><img src="images/coding.jpg" alt="At the desk"><img src="images/avatar.jpg" alt="Avatar"></div>
+</section>
 
-        <div class="mt-lg-0 mt-3 mb-4 mb-lg-0">
-          <a href="https://drive.google.com/file/d/1BKMNLicmdxrguiFLYefEPibZqSAn30CL/view?usp=sharing"
-            class="custom-btn btn" download>Download CV</a>
-        </div>
-      </div>
+<section id="roast">
+<p class="kick sans">roast-me</p>
+<h2>I asked an AI to roast me. It had material.</h2>
+<div class="roast">
+<p>You keep Google Search at 99.9%. Your own website said "under construction" for five years and still carried a 2020 template copyright.</p>
+<p>You work at Google and your most popular project is a port of an Amazon library. Loyalty: 404.</p>
+<p>You bought an ESC, motors, a flight controller and a battery, and no frame. All the dependencies, no main().</p>
+<p>Your side projects are a RAG over a 2000s sitcom, a tool for imams who procrastinate, and geospatial indexing. Your interests have no shared index key.</p>
+<p>Three years as a handball goalkeeper: the only role where getting hit in the face counts as a success. Great on-call training.</p>
+<p>Entrepreneurship: 5%. The other 95% is explaining the idea to anyone who stands still.</p>
+<p>You say you're "keeping up with AI". You have three agents working while you sleep. The AI is keeping up with you.</p>
+</div>
+</section>
 
-    </div>
-  </nav>
-  <!-- Linkedin pop up  -->
+<section id="mentoring">
+<p class="kick sans">Mentoring</p>
+<h2>What people say</h2>
+<div class="split" style="align-items:start">
+<div>
+<blockquote>"Hamza's mock interview was exceptional. He challenged me with a problem outside my comfort zone, which really tested my problem-solving skills."<footer class="sans">Mark, Software Engineer</footer></blockquote>
+<blockquote>"A fantastic system design mock interview. He presented a unique problem and gave excellent feedback."<footer class="sans">Mahsa, Solution Engineer</footer></blockquote>
+</div>
+<div>
+<blockquote>"Detailed and constructive feedback, instrumental in guiding my preparation."<footer class="sans">Divya, Senior Software Engineer</footer></blockquote>
+<blockquote>"Really good feedback on my LP stories and tips for the coding interview. Key to me receiving an offer."<footer class="sans">Heberto, Customer Support Engineer</footer></blockquote>
+</div>
+</div>
+<p>Mock interviews on <a href="https://igotanoffer.com/en/coach/hamza-2">IGotAnOffer</a>, mentoring on <a href="https://mentorcruise.com/mentor/hamzarhibi/">MentorCruise</a>, or a quick 15 minute call via <a href="https://calendly.com/elrhibihamza/30min">Calendly</a>.</p>
+</section>
 
+<section id="linkedin">
+<div class="note"><b>A small note on LinkedIn.</b> I got my account back after a long fight over posts about the war on Gaza. I'm <a href="https://www.linkedin.com/in/rhibi-hamza/">back on there</a>, still posting. 🇵🇸</div>
+</section>
 
-  <div class="alert alert-info alert-dismissible fade show" role="alert">
-    LinkedIn and I are having a little "disagreement" right now. Apparently, they're not big fans of free speech (or
-    Palestine). I'm working on getting my account back, but in the meantime, feel free to connect with me through
-    carrier pigeon. (Also, Free Palestine!) meanwhile, Free Free palestine 🇵🇸.
-    <button type="button" class="close" data-dismiss="alert" aria-label="Close">
-      <span aria-hidden="true">&times;</span>
-    </button>
-  </div>
-
-  <div class="modal fade" id="linkedin-popup" tabindex="-1" role="dialog" aria-labelledby="linkedin-popup-label"
-    aria-hidden="true">
-    <div class="modal-dialog" role="document">
-      <div class="modal-content">
-        <div class="modal-header">
-          <h5 class="modal-title" id="linkedin-popup-label">Why I'm not on Linkedin</h5>
-          <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-            <span aria-hidden="true">&times;</span>
-          </button>
-        </div>
-        <div class="modal-body">
-          <p>LinkedIn and I are having a little "disagreement" right now. Apparently, they're not big fans of free
-            speech (or Palestine). I'm working on getting my account back, but in the meantime, feel free to connect
-            with me through carrier pigeon. (Also, Free Palestine!)🇵🇸.</p>
-        </div>
-        <div class="modal-footer">
-          <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- HERO -->
-  <section class="hero d-flex flex-column justify-content-center align-items-center" id="intro">
-
-    <div class="container">
-      <div class="row">
-
-        <div class="mx-auto col-lg-5 col-md-5 col-10">
-          <img src="images/HamzaRhibi.png" class="img-fluid" style="border-radius: 50%;"
-            alt="Hamza Resume HTML Template">
-        </div>
-
-        <div class="d-flex flex-column justify-content-center align-items-center col-lg-7 col-md-7 col-12">
-          <div class="hero-text">
-
-            <h1 class="hero-title">👋 Hi, I'm Hamza</h1>
-
-            <a href="mailto:elrhibihamza@gmail.com" class="email-link">
-              elrhibihamza@gmail.com
-            </a>
-
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <section class="about section-padding" id="about">
-    <div class="container">
-      <div class="row">
-
-        <div class="col-lg-6 col-md-6 col-12">
-          <h3 class="mb-4">
-            Hamza's personal website. Powered by
-            <i class="fas fa-coffee"></i>,
-            <i class="fab fa-stack-overflow fa-lg"></i>,
-            and a sprinkle of Gemini
-            <img src="images/gemini.png">
-            magic.
-          </h3>
-
-          <p>SRE @ Google Search. I make sure the internet thingy works good.</p>
-
-          <p>My availability is targeted at 99.9%. Contact details are above. (Downtime may occur due to unforeseen acts
-            of cat or caffeine withdrawal.</p>
-
-          <button id="show-details" class="btn btn-primary">Show Details</button>
-          <ul id="details" class="mt-4 mb-5 mb-lg-0 profile-list list-unstyled" style="display: none;">
-            <li><strong>Full Name:</strong> Hamza Rhibi </li>
-            <li><strong>Website:</strong> sigm0oid.github.io</li>
-            <li><strong>Email:</strong> elrhibihamza@gmail.com</li>
-          </ul>
-
-        </div>
-
-        <div class="col-lg-5 mx-auto col-md-6 col-12">
-          <img src="images/true-agency.png" class="about-image img-fluid" alt="Hamza's Resume HTML Template">
-        </div>
-
-      </div>
-      <div class="row about-third">
-
-        <div class="col-lg-4 col-md-4 col-12">
-          <h3>Looking for Mock interviews?</h3>
-          <p>Please email me through contact details above. Or via <a href="https://igotanoffer.com/en/coach/hamza-2">My
-              Coaching Profile</a></p>
-        </div>
-        <div class="col-lg-4 col-md-4 col-12">
-          <h3>Looking for mentoring?</h3>
-          <p>
-          <p></p><a href="https://mentorcruise.com/mentor/hamzarhibi/">
-            <img src="https://cdn.mentorcruise.com/img/banner/navy-booking-badge.svg" width="240" alt="MentorCruise">
-          </a>
-          </p>
-        </div>
-        <div class="col-lg-4 col-md-4 col-12">
-          <h3>What about a quick 1:1?</h3>
-          <p>Let's have a quick 15 min call through <a href="https://calendly.com/elrhibihamza/30min">calendly</a></p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- TESTIMONIAL -->
-  <section id="testimonials" class="testimonials-section">
-    <div class="container">
-      <h2 class="text-white text-center mb-5">What People Say</h2>
-      <div class="owl-carousel owl-theme" id="testimonials-carousel">
-        <div class="item">
-          <div class="testimonial-item mx-auto">
-            <p class="lead">"Hamza's mock interview was exceptional. He challenged me with a problem outside my comfort
-              zone, which really tested my problem-solving skills. His feedback was invaluable."</p>
-            <div class="testimonial-author">
-              <i class="fas fa-user-tie fa-4x text-primary mb-3"></i>
-              <p class="mb-0">Mark, Software Engineer</p>
-            </div>
-          </div>
-        </div>
-        <div class="item">
-          <div class="testimonial-item mx-auto">
-            <p class="lead">"I had a fantastic system design mock interview with Hamza. He presented a unique problem
-              and provided excellent feedback that helped me understand areas for improvement. Highly recommend!"</p>
-            <div class="testimonial-author">
-              <i class="fas fa-user-cog fa-4x text-primary mb-3"></i>
-              <p class="mb-0">Mahsa, Solution Engineer</p>
-            </div>
-          </div>
-        </div>
-        <div class="item">
-          <div class="testimonial-item mx-auto">
-            <p class="lead">"Hamza's insights during our session were incredibly helpful. His detailed and constructive
-              feedback has been instrumental in guiding my preparation. Thank you for the impactful session!"</p>
-            <div class="testimonial-author">
-              <i class="fas fa-user-graduate fa-4x text-primary mb-3"></i>
-              <p class="mb-0">Divya, Senior Software Engineer</p>
-            </div>
-          </div>
-        </div>
-        <div class="item">
-          <div class="testimonial-item mx-auto">
-            <p class="lead">"Hamza provided really good feedback that helped me improve my LP stories and gave me tips
-              for the coding interview. His guidance was key to me receiving an offer. Great work ethic!"</p>
-            <div class="testimonial-author">
-              <i class="fas fa-user fa-4x text-primary mb-3"></i>
-              <p class="mb-0">Heberto, Customer Support Engineer</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section class="faq section-padding">
-    <div class="container">
-      <div class="row">
-        <div class="col-lg-12 col-12" style="visibility:hidden">
-          <h3 class="mb-5">Frequently Asked Questions</h3>
-          <div class="accordion" id="accordionExample">
-            </div>
-          <span class="faq-info-text">Please send us a message if you have anything to say. Send an email message to <strong>contact (at) tooplate (dot) com</strong></span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="contact section-padding pt-0" id="contact">
-    <div class="container">
-      <div class="row">
-        <div class="mx-auto col-lg-4 col-md-6 col-12">
-          <h3 class="my-4 pt-4 pt-lg-0">Website under construction</h3>
-          <p>
-            Things are still a bit messy around here, but I'm working on it! Check back soon for more updates and features.
-          </p>
-          <ul class="social-links mt-2">
-            <li><a href="https://fb.com/tooplate" rel="noopener" class="fab fa-facebook"></a></li>
-            <li><a href="twitter.com/sigm0oid" rel="noopener" class="fab fa-twitter"></a></li>
-            <li><a href="github.com/Sigm0oid" rel="noopener" class="fab fa-github"></a></li>
-            <li><a href="#" rel="noopener" class="fab fa-linkedin"></a></li>
-            <li><a href="#" rel="noopener" class="fab fa-youtube"></a></li>
-          </ul>
-          <p class="copyright-text mt-5 pt-3">Copyright &copy; 2020 Ben Resume Page</p>
-          <p>Design: <a href="https://www.tooplate.com" title="free HTML templates" target="_blank">Tooplate</a></p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-
-
-  </section>
-  <!-- SCRIPTS -->
-  <script src="js/jquery.min.js"></script>
-  <script src="js/bootstrap.min.js"></script>
-  <script src="js/smoothscroll.js"></script>
-  <script src="js/owl.carousel.min.js"></script>
-  <script src="js/custom.js"></script>
-
-</body>
-
-</html>
+<div class="foot">© 2026 Hamza Rhibi · written by hand, with a sprinkle of Gemini <img src="images/gemini.png" style="height:14px;vertical-align:middle"> · no trackers.</div>
+</div>
+<script src="js/hexstats.js"></script>
+<script>HexStats.draw(document.getElementById('hex'),{stroke:'#b4472b',fill:'rgba(180,71,43,.22)',grid:'#cfc6b6',text:'#1b1a17',font:'Georgia,serif',size:360});</script>
+</body></html>
